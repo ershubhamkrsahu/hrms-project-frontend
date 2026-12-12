@@ -14,7 +14,7 @@ export default function Footer() {
             velit nulla ipsum velit ad velit ex ex.
           </p>
           <div className='text-center align-items-center'>
-            <a href='mailto:ahmet4cetinkaya@outlook.com' className='text-muted text-decoration-none link-muted'>
+            <a href='mailto:er.shubhamkrsahu@gmail.com' className='text-muted text-decoration-none link-muted'>
               <i className='bi bi-envelope text-primary' /> mail@hrmsproject.com
             </a>
           </div>
