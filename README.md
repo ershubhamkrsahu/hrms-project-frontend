@@ -1,12 +1,14 @@
-> **Live demo:** [https://hrms-project-frontend-ershubhamkrsahu.vercel.app](https://hrms-project-frontend-ershubhamkrsahu.vercel.app)
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
+> **Live demo:** [https://hrms-project-frontend-ershubhamkrsa.vercel.app](https://hrms-project-frontend-ershubhamkrsa.vercel.app)
 
 <p align="center">
-  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/graphs/contributors"><img src="https://img.shields.io/github/contributors/ahmet-cetinkaya/hrms-project-frontend.svg?style=for-the-badge"></a>
-  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/network/members"><img src="https://img.shields.io/github/forks/ahmet-cetinkaya/hrms-project-frontend.svg?style=for-the-badge"></a>
-  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/stargazers"><img src="https://img.shields.io/github/stars/ahmet-cetinkaya/hrms-project-frontend.svg?style=for-the-badge"></a>
-  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/issues"><img src="https://img.shields.io/github/issues/ahmet-cetinkaya/hrms-project-frontend.svg?style=for-the-badge"></a>
-  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ahmet-cetinkaya/hrms-project-frontend.svg?style=for-the-badge"></a>
-  <a href="https://linkedin.com/in/ershubhamkrsahu"><img src="https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555"></a>
+  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/graphs/contributors"><img src="https://img.shields.io/github/contributors/ershubhamkrsahu/hrms-project-frontend.svg?style=for-the-badge"></a>
+  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/network/members"><img src="https://img.shields.io/github/forks/ershubhamkrsahu/hrms-project-frontend.svg?style=for-the-badge"></a>
+  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/stargazers"><img src="https://img.shields.io/github/stars/ershubhamkrsahu/hrms-project-frontend.svg?style=for-the-badge"></a>
+  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/issues"><img src="https://img.shields.io/github/issues/ershubhamkrsahu/hrms-project-frontend.svg?style=for-the-badge"></a>
+  <a href="https://github.com/ershubhamkrsahu/hrms-project-frontend/blob/master/LICENSE"><img src="https://img.shields.io/github/license/ershubhamkrsahu/hrms-project-frontend.svg?style=for-the-badge"></a>
+  <a href="https://github.com/ershubhamkrsahu"><img src="https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555"></a>
 </p>
 <br />
 
